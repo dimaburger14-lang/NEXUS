@@ -19,16 +19,16 @@
   "news": [],
   "support": [],
   "launcher": {
-    "version": "0.11.0",
-    "released_at": "2026-12-16T17:57:30Z",
-    "download_url": "https://github.com/dimaburger14-lang/NEXUS/releases/download/launcher-0.11.0/MinecraftLauncher-Setup-0.11.0.exe",
+    "version": "0.11.1",
+    "released_at": "2026-12-16T18:26:50Z",
+    "download_url": "https://github.com/dimaburger14-lang/NEXUS/releases/download/launcher-0.11.1/MinecraftLauncher-Setup-0.11.1.exe",
     "notes": [
-      "Первая версия лаунчера"
+      "Лаунчер сразу объясняет, если ник занят лицензией Minecraft"
     ],
     "installer": {
-      "sha256": "bf9e5b053cb10357d7b7589ea2307a423bd2b4b3a9d47f7a114df8807b42b33a",
-      "size": 4263977,
-      "signature": "u4rOp7lAlNp5VqQxGAL7tERAFpRgfeW2sp15sONMaE+W9WFsG/HCLudblIoxRtfhTPUntQ2MrnDIQtZS3t0NDg=="
+      "sha256": "dae922a11fb9e5ca9d4ff65dba652eb232363162f64e0ce39ca6a30bd5ebe439",
+      "size": 4270413,
+      "signature": "hTHl3Upb5RoGWXt+/B4hUMEJ20FTOPvqr7/EXnjNYyyxXZ0wB9Q9dB12oZal+LMOXPYLmN88qeYRvPjHjxCAAg=="
     }
   }
 }
