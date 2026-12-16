@@ -1,0 +1,34 @@
+{
+  "build": {
+    "build_id": "production",
+    "version": "1.0.0",
+    "minecraft_version": "1.21.1",
+    "loader": "neoforge",
+    "loader_version": "21.1.268",
+    "released_at": "2026-12-16T17:54:56Z"
+  },
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "released_at": "2026-12-16T17:54:56Z",
+      "notes": [
+        "Первая сборка сервера"
+      ]
+    }
+  ],
+  "news": [],
+  "support": [],
+  "launcher": {
+    "version": "0.11.0",
+    "released_at": "2026-12-16T17:57:30Z",
+    "download_url": "https://github.com/dimaburger14-lang/NEXUS/releases/download/launcher-0.11.0/MinecraftLauncher-Setup-0.11.0.exe",
+    "notes": [
+      "Первая версия лаунчера"
+    ],
+    "installer": {
+      "sha256": "bf9e5b053cb10357d7b7589ea2307a423bd2b4b3a9d47f7a114df8807b42b33a",
+      "size": 4263977,
+      "signature": "u4rOp7lAlNp5VqQxGAL7tERAFpRgfeW2sp15sONMaE+W9WFsG/HCLudblIoxRtfhTPUntQ2MrnDIQtZS3t0NDg=="
+    }
+  }
+}
