@@ -1,13 +1,20 @@
 {
   "build": {
     "build_id": "production",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "minecraft_version": "1.21.1",
     "loader": "neoforge",
     "loader_version": "21.1.268",
-    "released_at": "2026-12-16T17:54:56Z"
+    "released_at": "2026-12-17T16:58:14Z"
   },
   "changelog": [
+    {
+      "version": "1.0.1",
+      "released_at": "2026-12-17T16:58:14Z",
+      "notes": [
+        "Свои скины: загрузите скин в лаунчере, раздел «Аккаунт»"
+      ]
+    },
     {
       "version": "1.0.0",
       "released_at": "2026-12-16T17:54:56Z",
@@ -19,16 +26,19 @@
   "news": [],
   "support": [],
   "launcher": {
-    "version": "0.11.1",
-    "released_at": "2026-12-16T18:26:50Z",
-    "download_url": "https://github.com/dimaburger14-lang/NEXUS/releases/download/launcher-0.11.1/MinecraftLauncher-Setup-0.11.1.exe",
+    "version": "0.12.0",
+    "released_at": "2026-12-17T16:58:15Z",
+    "download_url": "https://github.com/dimaburger14-lang/NEXUS/releases/download/launcher-0.12.0/NEXUS-Setup-0.12.0.exe",
     "notes": [
-      "Лаунчер сразу объясняет, если ник занят лицензией Minecraft"
+      "Новое имя NEXUS и живая картинка с поездом",
+      "Загрузка своего скина в разделе «Аккаунт»",
+      "Вход с лицензией через официальный Minecraft Launcher",
+      "Лаунчер закрывается, когда открылась игра"
     ],
     "installer": {
-      "sha256": "dae922a11fb9e5ca9d4ff65dba652eb232363162f64e0ce39ca6a30bd5ebe439",
-      "size": 4270413,
-      "signature": "hTHl3Upb5RoGWXt+/B4hUMEJ20FTOPvqr7/EXnjNYyyxXZ0wB9Q9dB12oZal+LMOXPYLmN88qeYRvPjHjxCAAg=="
+      "sha256": "d8157a58c98b1632b0bf89b4b7b639edcdfc0691a28b7b07b08d19665fbf85d4",
+      "size": 4528781,
+      "signature": "9sn7iryB7Xvo4Ps/ApsK3I5nyZdr6TeKACMWNtxzEV29lE+G8WGEix1I2JNSc9iFMXKEjjDY+LWO+IEy/eTmCQ=="
     }
   }
 }
