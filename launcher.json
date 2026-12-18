@@ -1,13 +1,20 @@
 {
   "build": {
     "build_id": "production",
-    "version": "1.0.2",
+    "version": "1.0.3",
     "minecraft_version": "1.21.1",
     "loader": "neoforge",
     "loader_version": "21.1.268",
-    "released_at": "2026-12-17T19:20:25Z"
+    "released_at": "2026-12-18T16:42:53Z"
   },
   "changelog": [
+    {
+      "version": "1.0.3",
+      "released_at": "2026-12-18T16:42:53Z",
+      "notes": [
+        "Новые моды: Burnt Basic, Creating Space, Spud's Shops, Weavers Paradise, Cultivation (теплицы). Новые работы: поставщик для ядра, повар, охотник, учёный. Новый сервер."
+      ]
+    },
     {
       "version": "1.0.2",
       "released_at": "2026-12-17T19:20:25Z",
@@ -33,19 +40,16 @@
   "news": [],
   "support": [],
   "launcher": {
-    "version": "0.12.0",
-    "released_at": "2026-12-17T16:58:15Z",
-    "download_url": "https://github.com/dimaburger14-lang/NEXUS/releases/download/launcher-0.12.0/NEXUS-Setup-0.12.0.exe",
+    "version": "0.13.0",
+    "released_at": "2026-12-18T16:46:10Z",
+    "download_url": "https://github.com/dimaburger14-lang/NEXUS/releases/download/launcher-0.13.0/NEXUS-Setup-0.13.0.exe",
     "notes": [
-      "Новое имя NEXUS и живая картинка с поездом",
-      "Загрузка своего скина в разделе «Аккаунт»",
-      "Вход с лицензией через официальный Minecraft Launcher",
-      "Лаунчер закрывается, когда открылась игра"
+      "Справочник по серверу прямо в лаунчере: правила, теплицы, работы, боссы, космос. Новый адрес сервера."
     ],
     "installer": {
-      "sha256": "d8157a58c98b1632b0bf89b4b7b639edcdfc0691a28b7b07b08d19665fbf85d4",
-      "size": 4528781,
-      "signature": "9sn7iryB7Xvo4Ps/ApsK3I5nyZdr6TeKACMWNtxzEV29lE+G8WGEix1I2JNSc9iFMXKEjjDY+LWO+IEy/eTmCQ=="
+      "sha256": "5cbbbf3fb42af5d147137454a85cd7b4aaed249a6be8f58bb14298707fc2062a",
+      "size": 4552038,
+      "signature": "xwlhLvIgVSIxy85CkFATpc+uJ4LahHbKqyNHQg0+VWczZAhKnAHqihr2ml5ck66WRKZQqETiez03d5ZbwQKNBw=="
     }
   }
 }
