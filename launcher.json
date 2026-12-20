@@ -47,16 +47,16 @@
   "news": [],
   "support": [],
   "launcher": {
-    "version": "0.13.0",
-    "released_at": "2026-12-18T16:46:10Z",
-    "download_url": "https://github.com/dimaburger14-lang/NEXUS/releases/download/launcher-0.13.0/NEXUS-Setup-0.13.0.exe",
+    "version": "0.14.0",
+    "released_at": "2026-12-20T14:08:38Z",
+    "download_url": "https://github.com/dimaburger14-lang/NEXUS/releases/download/launcher-0.14.0/NEXUS-Setup-0.14.0.exe",
     "notes": [
-      "Справочник по серверу прямо в лаунчере: правила, теплицы, работы, боссы, космос. Новый адрес сервера."
+      "Запасной источник файлов на Яндекс Диске: если GitHub не открывается или режется, сборка скачается оттуда"
     ],
     "installer": {
-      "sha256": "5cbbbf3fb42af5d147137454a85cd7b4aaed249a6be8f58bb14298707fc2062a",
-      "size": 4552038,
-      "signature": "xwlhLvIgVSIxy85CkFATpc+uJ4LahHbKqyNHQg0+VWczZAhKnAHqihr2ml5ck66WRKZQqETiez03d5ZbwQKNBw=="
+      "sha256": "b7b207c3a13a3dc8112d6ce1a3c8a1c0095f046bcd0c2e61b8c02ae9a2c21a96",
+      "size": 4564238,
+      "signature": "m8hnhdSNhMKfmoDPjhChXfGEfGBZ76EtA9F/Wtc6sR04JgUBJPAbnvS7zMnJqGPkp4AcbomNHvskTziZq4+QAg=="
     }
   }
 }
