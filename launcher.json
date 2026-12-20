@@ -1,13 +1,20 @@
 {
   "build": {
     "build_id": "production",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "minecraft_version": "1.21.1",
     "loader": "neoforge",
     "loader_version": "21.1.268",
-    "released_at": "2026-12-18T16:42:53Z"
+    "released_at": "2026-12-20T12:54:08Z"
   },
   "changelog": [
+    {
+      "version": "1.0.4",
+      "released_at": "2026-12-20T12:54:08Z",
+      "notes": [
+        "Убран мод MCEF (встроенный браузер): из-за него у некоторых игроков игра вылетала при запуске"
+      ]
+    },
     {
       "version": "1.0.3",
       "released_at": "2026-12-18T16:42:53Z",
