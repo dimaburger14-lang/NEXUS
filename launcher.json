@@ -1,13 +1,20 @@
 {
   "build": {
     "build_id": "production",
-    "version": "1.0.5",
+    "version": "1.0.6",
     "minecraft_version": "1.21.1",
     "loader": "neoforge",
     "loader_version": "21.1.268",
-    "released_at": "2026-12-20T16:10:09Z"
+    "released_at": "2026-12-21T13:10:24Z"
   },
   "changelog": [
+    {
+      "version": "1.0.6",
+      "released_at": "2026-12-21T13:10:24Z",
+      "notes": [
+        "Обновлён мод зон Spawn Zones 1.1.1: новая синяя зона «без спор» (там не появляются мобы Spore)"
+      ]
+    },
     {
       "version": "1.0.5",
       "released_at": "2026-12-20T16:10:09Z",
