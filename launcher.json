@@ -68,16 +68,16 @@
   "news": [],
   "support": [],
   "launcher": {
-    "version": "0.14.0",
-    "released_at": "2026-12-20T14:08:38Z",
-    "download_url": "https://github.com/dimaburger14-lang/NEXUS/releases/download/launcher-0.14.0/NEXUS-Setup-0.14.0.exe",
+    "version": "0.14.1",
+    "released_at": "2026-12-21T23:42:03Z",
+    "download_url": "https://github.com/dimaburger14-lang/NEXUS/releases/download/launcher-0.14.1/NEXUS-Setup-0.14.1.exe",
     "notes": [
-      "Запасной источник файлов на Яндекс Диске: если GitHub не открывается или режется, сборка скачается оттуда"
+      "Загрузка через Яндекс Диск убрана: файлы скачиваются только с GitHub"
     ],
     "installer": {
-      "sha256": "b7b207c3a13a3dc8112d6ce1a3c8a1c0095f046bcd0c2e61b8c02ae9a2c21a96",
-      "size": 4564238,
-      "signature": "m8hnhdSNhMKfmoDPjhChXfGEfGBZ76EtA9F/Wtc6sR04JgUBJPAbnvS7zMnJqGPkp4AcbomNHvskTziZq4+QAg=="
+      "sha256": "2458ff6d38af8229516c7825a246672f1c04660813b92203f8873305ecd4b605",
+      "size": 4562095,
+      "signature": "j5v5LMSrpQ1oEnHpFmRbqlXH6K5RZaNNEFFZgc6gX5Bs7B6pU4plTYh4C/vt30z8SG6RTtTwvzd22wXMX710AQ=="
     }
   }
 }
