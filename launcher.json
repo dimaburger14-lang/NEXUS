@@ -1,13 +1,22 @@
 {
   "build": {
     "build_id": "production",
-    "version": "1.0.8",
+    "version": "1.0.9",
     "minecraft_version": "1.21.1",
     "loader": "neoforge",
     "loader_version": "21.1.268",
-    "released_at": "2026-12-22T01:22:10Z"
+    "released_at": "2026-12-22T19:14:05Z"
   },
   "changelog": [
+    {
+      "version": "1.0.9",
+      "released_at": "2026-12-22T19:14:05Z",
+      "notes": [
+        "SecurityCraft: кодовые замки, сканеры, камеры и укреплённые блоки",
+        "Могилу может открыть любой игрок и забрать часть вещей",
+        "Над жителями с работой видна надпись"
+      ]
+    },
     {
       "version": "1.0.8",
       "released_at": "2026-12-22T01:22:10Z",
