@@ -1,0 +1,13 @@
+{
+  "version": "0.14.2",
+  "released_at": "2026-12-24T21:05:38Z",
+  "download_url": "https://github.com/dimaburger14-lang/NEXUS/releases/download/license-0.14.2/NEXUS-License-Setup-0.14.2.exe",
+  "notes": [
+    "Лаунчер теперь обновляет сам себя"
+  ],
+  "installer": {
+    "sha256": "a6c82b3560e777e03d4ee8608bb09e328717d31fb2edeb5bb2903700bdcd0f24",
+    "size": 4572671,
+    "signature": "PsB6tUvs62zoJlOEnH0/RPl2rxSVTBPy3YBpnqLXhhnliwkNYJk8bAmliOgqydsoRTMp0hZ4WZfjiJR18ncgDg=="
+  }
+}
